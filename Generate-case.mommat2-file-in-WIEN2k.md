@@ -2,5 +2,5 @@
 
 * Increase the number of empty states by setting Emax=5 Ry in `case.in1[c]` (and `case.inso` for the calculation with spin-orbit coupling) input files.
 
-  > K-VECTORS FROM UNIT:4   -9.0      10.0    10   emin / de (emax=Ef+de) / nband
-  > -----------------------------------^
+> K-VECTORS FROM UNIT:4   -9.0      10.0    10   emin / de (emax=Ef+de) / nband
+> -----------------------------------^
