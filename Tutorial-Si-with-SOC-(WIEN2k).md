@@ -125,4 +125,4 @@ We can determine longitudinal and transverse masses in the conduction band:
 m_CB(xx)/m0 = 1/1.071 = 0.93
 m_CB(yy)/m0 = 1/5.186 = 0.19
 ```
-The corresponding band curvature masses are `0.96` and `0.20`.
+The corresponding band curvature masses are `0.96` and `0.20`. The error of 3% is acceptable.
