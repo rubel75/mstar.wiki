@@ -1,4 +1,4 @@
-Here is a master script to run the tutorial:
+We calculate the effective masses in Si with spin-orbit coupling (SOC) with GGA-PBE XC. Here is a master script to run the tutorial:
 ```
 #!/bin/bash
 
@@ -106,7 +106,8 @@ Let's inspect the output file `minv_ij-up.dat` and locate the 1st k point (Gamma
 ```
 Each eigenstate is double degenerate (due to SOC and Gamma symmetry). The effective masses are
 ```
-m_SO/m0 = 1/(-4.335) = -0.23
-m_LH/m0 = 1/(-5.159) = -0.19
-m_HH/m0 = 1/(-3.738) = -0.27
+m_SO(xx)/m0 = 1/(-4.335) = -0.23
+m_LH(xx)/m0 = 1/(-5.159) = -0.19
+m_HH(xx)/m0 = 1/(-3.738) = -0.27
 ```
+and well agree with results obtained from the band curvature `-0.23`, `-0.19`, and `-0.26`.
