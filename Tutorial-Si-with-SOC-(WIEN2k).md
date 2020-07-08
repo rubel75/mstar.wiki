@@ -50,3 +50,42 @@ x optic -so -up
 # reset the editor settings back
 export EDITOR=$EDITOR2 
 ```
+
+When `mstar` calculation is executed, you will see this output:
+```
+ Detected input arguments = 2
+ Input mommat file = mass.mommat2up
+ Degeneracy tolerance dEtol = 1e-5 [Ha]
+ Confirming text-to-number conversion dEtol =  1.00000E-05 [Ha]
+ The input file mass.mommat2up was found.
+  number of lines in mommat file = 327804
+ Entering the main loop...
+ KP: 1 bands: 180 progress:   4%
+ KP: 2 bands: 176 progress:   9%
+ KP: 3 bands: 180 progress:  14%
+ KP: 4 bands: 176 progress:  19%
+ KP: 5 bands: 176 progress:  24%
+ KP: 6 bands: 176 progress:  28%
+ KP: 7 bands: 178 progress:  33%
+ KP: 8 bands: 180 progress:  38%
+ KP: 9 bands: 180 progress:  43%
+ KP: 10 bands: 182 progress:  48%
+ KP: 11 bands: 176 progress:  53%
+ KP: 12 bands: 180 progress:  58%
+ KP: 13 bands: 186 progress:  63%
+ KP: 14 bands: 180 progress:  68%
+ KP: 15 bands: 184 progress:  74%
+ KP: 16 bands: 188 progress:  79%
+ KP: 17 bands: 180 progress:  84%
+ KP: 18 bands: 180 progress:  89%
+ KP: 19 bands: 186 progress:  94%
+ KP: 20 bands: 186 progress: 100%
+ Summary of the output:
+ (1) Components of the (m0/m*_ij) tensor are stored in file minv_ij-up.dat
+ (2) The conductivity inverse eff. masses m0/m_c = 1/3*Tr(m0/m*_ij)
+     are stored in file minv_c-up.dat
+ (3) Principal components of the (m0/m*_ij) tensor
+     are stored in file minv_pr-up.dat
+ (4) Density of states inverse effective mass
+     m0/m*_d = m0/(m_1*m_2*m_3)**(1/3) are stored in file minv_d-up.dat
+```
