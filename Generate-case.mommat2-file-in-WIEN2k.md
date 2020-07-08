@@ -34,7 +34,7 @@
   ```
   Here is the relevant part of the `case.inop` file
   ```
-  -5.0 5.0 9999 Emin, Emax for matrix elements, NBvalMAX
+  -5.0 7.0 9999 Emin, Emax for matrix elements, NBvalMAX
   ------^
   ```
   Emin is set by default to -5 Ry, but sometimes it is not low enough. Check lowest energy eigenvalues in `case.energy[so[up]]` and make sure your Emin is lower than the lowest energy eigenstate.
