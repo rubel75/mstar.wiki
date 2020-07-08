@@ -126,3 +126,5 @@ m_CB(xx)/m0 = 1/1.071 = 0.93
 m_CB(yy)/m0 = 1/5.186 = 0.19
 ```
 The corresponding band curvature masses are `0.96` and `0.20`. The error of 3% is acceptable.
+
+If you want to get a feel for convergence with respect to Emax, you can edit `${case}.inop` and set Emax to a smaller value (e.g., 1 Ry). Then re-run `optic` and `mstar`. You should see fewer bands in the output `minv_ij-up.dat` file. Also, the accuracy of m* will drop.
