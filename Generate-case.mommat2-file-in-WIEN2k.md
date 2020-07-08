@@ -21,8 +21,8 @@
   ```
   Options:
     * `[-band]` enables reading of the `case.klist_band` file. This way you can calculate masses only for 1 k point (e.g., Gamma [0 0 0]).
-    * [-up/dn] is needed only for spin-polarized calculations.
-    * [-orb] is needed when you add an orbital potential (DFT+U).
+    * `[-up/dn]` is needed only for spin-polarized calculations.
+    * `[-orb]` is needed when you add an orbital potential (DFT+U).
 
 * (for SOC calculations only) Emulate a spin-polarized calculation for the optics module (these links should be removed after an effective mass calculation and before other calculations can be performed)
   ```
