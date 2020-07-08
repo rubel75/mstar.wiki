@@ -111,3 +111,18 @@ m_LH(xx)/m0 = 1/(-5.159) = -0.19
 m_HH(xx)/m0 = 1/(-3.738) = -0.27
 ```
 and well agree with results obtained from the band curvature `-0.23`, `-0.19`, and `-0.26`.
+
+Bottom of the conduction band (bands 9-10) is located at k point #15. Here is the relevant section of the output file `minv_ij-up.dat`:
+```
+# KP: 15 NBCDER: 184 NEMAX: 184
+...
+  9  1.071E+00  5.186E+00  5.186E+00 -3.791E-07 -3.873E-11 -2.610E-11
+ 10  1.071E+00  5.186E+00  5.186E+00 -4.346E-08  3.840E-11  9.193E-12\
+...
+```
+We can determine longitudinal and transverse masses in the conduction band:
+```
+m_CB(xx)/m0 = 1/1.071 = 0.93
+m_CB(yy)/m0 = 1/5.186 = 0.19
+```
+The corresponding band curvature masses are `0.96` and `0.20`.
