@@ -28,7 +28,7 @@
   ln -s case.vectorso case.vectorsoup
   ```
 
-* Copy the `optic` input file and enable writing of matrix elements (change writing option to `ON`) as well as extend Emax to 7~Ry in
+* Copy the `optic` input file and enable writing of matrix elements (change writing option to `ON`) as well as extend Emax to 7 Ry in
   ```
   cp $WIENROOT/SRC_templates/case.inop case.inop
   ```
