@@ -90,7 +90,7 @@ When `mstar` calculation is executed, you will see this output (20 k points, ~18
      m0/m*_d = m0/(m_1*m_2*m_3)**(1/3) are stored in file minv_d-up.dat
 ```
 
-Let's inspect the output file and locate the 1st k point (Gamma point). Bands 3-8 correspond to split off, light hole, and heavy hole:
+Let's inspect the output file `minv_ij-up.dat` and locate the 1st k point (Gamma point). Bands 3-8 correspond to split off, light hole, and heavy hole:
 ```
 ...
 # band 1=xx;     2=yy;      3=zz;     4=yz;       5=xz;      6=xy
