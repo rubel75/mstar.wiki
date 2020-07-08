@@ -13,3 +13,9 @@
   -----^
   ```
   In this example we set Emax = 10 Ry for LAPW1 and 7 Ry for LAPWSO. There is no universal number, but this is a good starting point for _s-p_ chemical bonds. Eventually you need to check the convergence of calculated m*. For states with a significant contribution of _d_ electrons, we recommend adding HELOs (see below).
+
+* Get eigenvalues and wave functions for k points of interest (those in `case.klist` or `case.klist_band` files)
+  ```
+  x lapw1 [-band]
+  x lapwso
+  ```
