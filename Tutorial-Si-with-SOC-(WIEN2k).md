@@ -90,7 +90,7 @@ When `mstar` calculation is executed, you will see this output (20 k points, ~18
      m0/m*_d = m0/(m_1*m_2*m_3)**(1/3) are stored in file minv_d-up.dat
 ```
 
-Let's inspect the output file `minv_ij-up.dat` and locate the 1st k point (Gamma point). Bands 3-8 correspond to split off, light hole, and heavy hole:
+Let's inspect the output file `minv_ij-up.dat` and locate the 1st k point (Gamma point). Bands 3-8 correspond to split off (SO), light hole (LH), and heavy hole (HH):
 ```
 ...
 # band 1=xx;     2=yy;      3=zz;     4=yz;       5=xz;      6=xy
@@ -103,4 +103,10 @@ Let's inspect the output file `minv_ij-up.dat` and locate the 1st k point (Gamma
   7 -3.738E+00 -3.738E+00 -3.738E+00  2.639E+00  2.639E+00  2.639E+00
   8 -3.738E+00 -3.738E+00 -3.738E+00  2.639E+00  2.639E+00  2.639E+00
 ...
+```
+Each eigenstate is double degenerate (due to SOC and Gamma symmetry). The effective masses are
+```
+m_SO/m0 = 1/(-4.335) = -0.23
+m_LH/m0 = 1/(-5.159) = -0.19
+m_HH/m0 = 1/(-3.738) = -0.27
 ```
