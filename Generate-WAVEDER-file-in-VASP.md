@@ -14,4 +14,4 @@ Tests show that m* values calculated with `LPEAD =.TRUE.` make no sense.
 
 Eventually you need to check the convergence of calculated m* with respect to `NBANDS`. Our experience shows that _s-p_ chemical bonds are easier to converge.
 
-It is more difficult to deal with states that have a significant contribution of _d_ electrons, where the error for m* can be ~40%. It is recommended to verify the accuracy using a finite difference for a specific material. In WIEN2k we use an extended basis set (high-energy local orbitals) to improve masses for _d_ states. Then the m* error drops to 5%. Unfortunately, there is no same strategy for VASP :(
+It is more difficult to deal with states that have a significant contribution of _d_ electrons, where the error for m* can be ~40%. It is recommended to verify the accuracy using a finite difference for a specific material. In WIEN2k we use an [extended basis set](https://github.com/rubel75/mstar/wiki/Generate-case.mommat2-file-in-WIEN2k) (high-energy local orbitals) to improve masses for _d_ states. Then the m* error drops to 5%. Unfortunately, there is no same strategy for VASP :(
