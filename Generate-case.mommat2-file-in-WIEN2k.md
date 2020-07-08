@@ -16,10 +16,12 @@
 
 * Get eigenvalues and wave functions for k points of interest (those in `case.klist` or `case.klist_band` files)
   ```
-  x lapw1 [-band]
+  x lapw1 [-up/-dn] [-band]
   x lapwso # only needed with SOC
   ```
   The option `[-band]` enables reading of the `case.klist_band` file. This way you can calculate masses only for 1 k point (e.g., Gamma [0 0 0]).
+
+  The option [-up/dn] is needed for spin-polarized calculations only.
 
 * (for SOC calculations only) Emulate a spin-polarized calculation for the optics module (these links should be removed after an effective mass calculation and before other calculations can be performed)
   ```
