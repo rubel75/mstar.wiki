@@ -62,3 +62,4 @@
         1   5-0.133054E-05-0.588856E-06-0.124513E-06-0.326904E-06 0.461745E-06 0.283767E-06   0.00270892
         1   6-0.180857E-05 0.935327E-07-0.328733E-07-0.254973E-06-0.460425E-06-0.533908E-06   0.00270892
   ```
+  The first two columns are band indexes. Make sure it starts with `1   1`. If this is not the case, your Emin is not low enough and `mstart` will generate an error.
