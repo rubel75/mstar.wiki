@@ -72,12 +72,12 @@ Once we have `case.mommat2[up/dn]` file, we can run `mstar` to calculate the eff
 
 ### Extended basis set
 
-It is notoriously difficult to converge m* for bands with a significant contribution of _d_ electrons. The efficient solution is to extend the basis set by including high-energy local orbitals. It is done by executing
+It is notoriously difficult to converge m* for bands with a significant contribution of _d_ electrons. The efficient solution is to extend the basis set by including high-energy local orbitals (HELOs). It is done by executing
 ```
 x_nmr -mode in1 -nodes 3 -up
 cp case.in1(c)_nmr case.in1(c)
 ```
-Here we add LOs with up to 3 additional nodes (treat it as a convergence parameter). They appear as additional lines in the input file `case.in1(c)`. For instance, if the material contains 3d electrons, `-nodes 3` will add HELOs that cover up to 7f states at ~100 Ry (!) above the Fermi energy. These _f_ states are needed to properly describe d-f coupling in the perturbation sum p^2/dE. This notion is very similar to NMR calculations, see papers by R. Laskowski and P. Blaha [Phys. Rev. B **85**, 035132](https://doi.org/10.1103/PhysRevB.85.035132) and [Phys. Rev. B **89**, 014402](https://doi.org/10.1103/physrevb.89.014402).
+Here we add LOs with up to 3 additional nodes (treat it as a convergence parameter). HELOs appear as additional lines in the input file `case.in1(c)`. For instance, if the material contains 3d electrons, `-nodes 3` will add HELOs that cover up to 7f states at ~100 Ry (!) above the Fermi energy. These _f_ states are needed to properly describe d-f coupling in the perturbation sum p^2/dE. This notion is very similar to NMR calculations, see papers by R. Laskowski and P. Blaha [Phys. Rev. B **85**, 035132](https://doi.org/10.1103/PhysRevB.85.035132) and [Phys. Rev. B **89**, 014402](https://doi.org/10.1103/physrevb.89.014402).
 
 After this procedure, Emax will be automatically set to almost Inf in the input file `case.in1(c)`. This implies that _all_ eigenvalues need to be calculated, which can be time consuming. Accordingly, we also need to raise Emax for LAPWSO such that _all_ eigenvalues are computed. Here is the relevant part of `case.inso`
 ```
