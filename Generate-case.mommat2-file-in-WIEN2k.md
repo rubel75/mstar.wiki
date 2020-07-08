@@ -68,3 +68,13 @@
   The first two columns are band indexes i and j for the matrix elements <u_j|p|u_i>. Make sure it starts with `1   1` pair, which means the first band. If this is not the case, your Emin is not low enough and `mstart` will generate an error.
 
 Once we have `case.mommat2[up/dn]` file, we can run `mstar` to calculate the effective mass tensor.
+
+
+### Extended basis set
+
+It is notoriously difficult to converge m* for bands with a significant contribution of _d_ electrons. The efficient solution is to extend the basis set by including high-energy local orbitals. It is done by executing
+```
+x_nmr -mode in1 -nodes 3 -up
+cp case.in1(c)_nmr case.in1(c)
+```
+Here we add LOs with up to 3 additional nodes. They appear as additional lines in the input file `case.in1(c)`. For instance, if the material contains 3_d_ electrons, `-nodes 3` will add HELOs that cover up to 7_f_ states!
