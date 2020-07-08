@@ -10,7 +10,7 @@ EDITOR2=$EDITOR # save settings
 export EDITOR=cat # prevent opening files for editing
 
 # initialization
-cp /path/to/mstar/test_files/Si.struct ${case}.struct
+cp /path/to/mstar/test_files/W2k/Si.struct ${case}.struct
 init_lapw -b -vxc 13 -rkmax 7 -numk 500
 
 # run SCF without SOC
