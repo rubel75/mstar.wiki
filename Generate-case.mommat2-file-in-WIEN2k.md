@@ -2,10 +2,12 @@
 
 * Increase the number of empty states by setting a larger Emax in `case.in1[c]` (and `case.inso` for the calculation with spin-orbit coupling (SOC)) input files.
 
-  Here is the relevant part of `case.in1[c]`
+  Here is the relevant parts of `case.in1[c]`
   ```
   K-VECTORS FROM UNIT:4   -9.0      10.0    10   emin / de (emax=Ef+de) / nband
   -----------------------------------^
+  ...
+  ON           ON/OFF   writes MME to unit 4
   ```
   Here is the relevant part of `case.inso`
   ```
