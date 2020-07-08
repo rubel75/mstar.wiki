@@ -51,7 +51,7 @@ x optic -so -up
 export EDITOR=$EDITOR2 
 ```
 
-When `mstar` calculation is executed, you will see this output:
+When `mstar` calculation is executed, you will see this output (20 k points, ~180 bands each):
 ```
  Detected input arguments = 2
  Input mommat file = mass.mommat2up
@@ -88,4 +88,19 @@ When `mstar` calculation is executed, you will see this output:
      are stored in file minv_pr-up.dat
  (4) Density of states inverse effective mass
      m0/m*_d = m0/(m_1*m_2*m_3)**(1/3) are stored in file minv_d-up.dat
+```
+
+Let's inspect the output file and locate the 1st k point (Gamma point). Bands 3-8 correspond to split off, light hole, and heavy hole:
+```
+...
+# band 1=xx;     2=yy;      3=zz;     4=yz;       5=xz;      6=xy
+# KP: 1 NBCDER: 180 NEMAX: 180
+...
+  3 -4.335E+00 -4.335E+00 -4.335E+00 -6.862E-09 -2.179E-07 -4.309E-07
+  4 -4.335E+00 -4.335E+00 -4.335E+00  5.618E-07  4.223E-07  4.312E-07
+  5 -5.159E+00 -5.159E+00 -5.159E+00 -2.639E+00 -2.639E+00 -2.639E+00
+  6 -5.159E+00 -5.159E+00 -5.159E+00 -2.639E+00 -2.639E+00 -2.639E+00
+  7 -3.738E+00 -3.738E+00 -3.738E+00  2.639E+00  2.639E+00  2.639E+00
+  8 -3.738E+00 -3.738E+00 -3.738E+00  2.639E+00  2.639E+00  2.639E+00
+...
 ```
