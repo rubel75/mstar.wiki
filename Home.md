@@ -1,4 +1,4 @@
-Welcome to the mstar wiki!
+Welcome to the `mstar` wiki!
 
 * [How to generate case.mommat2 file in WIEN2k](https://github.com/rubel75/mstar/wiki/Generate-case.mommat2-file-in-WIEN2k)
 
