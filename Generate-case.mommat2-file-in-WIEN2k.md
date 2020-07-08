@@ -12,7 +12,7 @@
   -10 7.0                Emin, Emax
   -----^
   ```
-  In this example we set Emax = 10 Ry for LAPW1 and 7 Ry for LAPWSO. There is no universal number, but this is a good starting point for _s-p_ chemical bonds. Eventually you need to check the convergence of calculated m*. For states with a significant contribution of _d_ electrons, we recommend adding HELOs (see below).
+  In this example we set Emax = 10 Ry for LAPW1 and 7 Ry for LAPWSO. There is no universal number, but this is a good conservative starting point for _s-p_ chemical bonds. Eventually you need to check the convergence of calculated m*. For states with a significant contribution of _d_ electrons, we recommend adding HELOs (see below).
 
 * Get eigenvalues and wave functions for k points of interest (those in `case.klist` or `case.klist_band` files)
   ```
@@ -53,7 +53,7 @@
   ```
      Complex momentum matrix elements: (Re_x,Im_x),(Re_y,Im_y),(Re_z,Im_z)
 
-     KP:     1 NEMIN NEMAX :     1 5568 dE:  -5.0   5.0 K:         1
+     KP:     1 NEMIN NEMAX :     1 5568 dE:  -5.0   7.0 K:         1
 
         1   1 0.897164E-04-0.194189E-07-0.586276E-04-0.233645E-07-0.256154E-05-0.183914E-11   0.00000000
         1   2 0.460502E-04-0.175119E-08-0.300926E-04 0.720100E-09 0.499443E-05 0.110182E-03   0.00000000
