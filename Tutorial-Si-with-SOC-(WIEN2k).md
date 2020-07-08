@@ -117,7 +117,7 @@ Bottom of the conduction band (bands 9-10) is located at k point #15. Here is th
 # KP: 15 NBCDER: 184 NEMAX: 184
 ...
   9  1.071E+00  5.186E+00  5.186E+00 -3.791E-07 -3.873E-11 -2.610E-11
- 10  1.071E+00  5.186E+00  5.186E+00 -4.346E-08  3.840E-11  9.193E-12\
+ 10  1.071E+00  5.186E+00  5.186E+00 -4.346E-08  3.840E-11  9.193E-12
 ...
 ```
 We can determine longitudinal and transverse masses in the conduction band:
