@@ -8,6 +8,7 @@
   -----------------------------------^
   ...
   ON           ON/OFF   writes MME to unit 4
+  -^
   ```
   Here is the relevant part of `case.inso`
   ```
