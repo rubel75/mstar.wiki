@@ -27,3 +27,14 @@
   ln -s case.vsp case.vspdn
   ln -s case.vectorso case.vectorsoup
   ```
+
+* Copy the `optic` input file and enable writing of matrix elements (change writing option to `ON`) as well as extend Emax to 7~Ry in
+  ```
+  cp $WIENROOT/SRC_templates/case.inop case.inop
+  ```
+  Here is the relevant part of the `case.inop` file
+  ```
+  -5.0 5.0 9999 Emin, Emax for matrix elements, NBvalMAX
+  ------^
+  ```
+  Emin is set by default to -5 Ry, but sometimes it is not low enough. Check lowest energy eigenvalues in `case.energy[so]` and make sure your Emin is lower than the lowest energy eigenstate.
