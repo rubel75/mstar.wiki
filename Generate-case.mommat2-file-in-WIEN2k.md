@@ -38,3 +38,27 @@
   ------^
   ```
   Emin is set by default to -5 Ry, but sometimes it is not low enough. Check lowest energy eigenvalues in `case.energy[so[up]]` and make sure your Emin is lower than the lowest energy eigenstate.
+
+* Calculate optical matrix elements
+  ```
+  x optic [-so -up]
+  ```
+  The options `[-so -up]` are for SOC.
+
+* Check `case.mommat2[up/dn]` file
+  ```
+  head model1.mommat2[up]
+  ```
+  This is a sample output
+  ```
+     Complex momentum matrix elements: (Re_x,Im_x),(Re_y,Im_y),(Re_z,Im_z)
+
+     KP:     1 NEMIN NEMAX :     1 5568 dE:  -5.0   5.0 K:         1
+
+        1   1 0.897164E-04-0.194189E-07-0.586276E-04-0.233645E-07-0.256154E-05-0.183914E-11   0.00000000
+        1   2 0.460502E-04-0.175119E-08-0.300926E-04 0.720100E-09 0.499443E-05 0.110182E-03   0.00000000
+        1   3-0.699317E-04-0.363833E-04-0.584372E-04 0.662121E-04-0.236869E-05-0.134026E-05   0.00001037
+        1   4 0.323770E-04 0.324951E-04 0.114571E-05-0.933557E-05-0.106588E-04 0.402023E-05   0.00001037
+        1   5-0.133054E-05-0.588856E-06-0.124513E-06-0.326904E-06 0.461745E-06 0.283767E-06   0.00270892
+        1   6-0.180857E-05 0.935327E-07-0.328733E-07-0.254973E-06-0.460425E-06-0.533908E-06   0.00270892
+  ```
