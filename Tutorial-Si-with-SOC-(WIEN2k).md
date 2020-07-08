@@ -104,7 +104,7 @@ Let's inspect the output file `minv_ij-up.dat` and locate the 1st k point (Gamma
   8 -3.738E+00 -3.738E+00 -3.738E+00  2.639E+00  2.639E+00  2.639E+00
 ...
 ```
-Each eigenstate is double degenerate (due to SOC and Gamma symmetry). The effective masses are
+Each eigenstate is double degenerate (due to SOC and Gamma symmetry). The effective masses in [100] direction are
 ```
 m_SO(xx)/m0 = 1/(-4.335) = -0.23
 m_LH(xx)/m0 = 1/(-5.159) = -0.19
