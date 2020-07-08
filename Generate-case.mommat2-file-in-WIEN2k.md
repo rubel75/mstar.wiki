@@ -12,4 +12,4 @@
   -10 7.0                Emin, Emax
   -----^
   ```
-  Here we set Emax = 10 Ry for LAPW1 and 7 Ry for LAPWSO. There is no universal number, but this is a good starting point for _s-p_ chemical bonds. Eventually you need to check the convergence.
+  Here we set Emax = 10 Ry for LAPW1 and 7 Ry for LAPWSO. There is no universal number, but this is a good starting point for _s-p_ chemical bonds. Eventually you need to check the convergence of calculated m*. For states with a significant contribution of _d_ electrons, we recommend adding HELOs (see below).
