@@ -19,3 +19,4 @@
   x lapw1 [-band]
   x lapwso # only needed with SOC
   ```
+  The option `[-band]` enables reading of the `case.klist_band` file. This way you can calculate masses only for 1 k point (e.g., Gamma [0 0 0]).
