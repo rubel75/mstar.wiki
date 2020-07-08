@@ -84,3 +84,4 @@ After this procedure, Emax will be automatically set to almost Inf in the input 
 -10 999.0                Emin, Emax
 -----^
 ```
+Then we proceed with getting eigenvalues and wave functions as described above.
