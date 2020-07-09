@@ -147,4 +147,4 @@ m_CB(xx)/m0 = 1/5.181 = 0.19
 m_CB(yy)/m0 = 1/1.062 = 0.94
 ```
 
-Results can be compared to [all electron calculations](https://github.com/rubel75/mstar/wiki/Tutorial-Si-with-SOC-(WIEN2k)) with WIEN2k.
+Results agree almost exactly with the WIEN2k [all electron calculations](https://github.com/rubel75/mstar/wiki/Tutorial-Si-with-SOC-(WIEN2k)).
