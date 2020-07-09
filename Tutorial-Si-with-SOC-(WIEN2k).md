@@ -51,6 +51,8 @@ x optic -so -up
 export EDITOR=$EDITOR2 
 ```
 
+There is no need to make a dense k mesh as as one would normally do for optical calculations.
+
 When `mstar` calculation is executed, you will see this output (20 k points, ~180 bands each):
 ```
  Detected input arguments = 2
