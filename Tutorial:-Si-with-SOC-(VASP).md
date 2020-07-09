@@ -1,4 +1,4 @@
-In this tutorial we compute Si effective masses. The input files are
+In this tutorial we compute Si effective masses with spin-orbit coupling (SOC) and GGA-PBE XC. The input files are
 
 INCAR
 ```
@@ -52,6 +52,11 @@ Gamma
 Since the conduction band min is not at Gamma, the choice of k point mesh is important. With 7x7x7 you get a k point (#15) very close to the minimum.
 
 POTCAR: PAW_PBE Si 05Jan2001 potential was used from `potpaw_PBE.54/Si/POTCAR`
+
+Once INCAR, POSCAR, KPOINTS, and POTCAR files are in place, we can run VASP calculation (noncollinear mode because of SOC)
+```
+/path/to/VASP/bin/vasp_ncl
+```
 
 Once VASP calculation is dine, execute `mstar`
 ```
