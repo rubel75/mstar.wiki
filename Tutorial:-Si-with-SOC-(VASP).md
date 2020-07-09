@@ -111,3 +111,40 @@ The output is
      m0/m*_d = m0/(m_1*m_2*m_3)**(1/3) are stored in file minv_d.dat
  See the file header for the description
 ```
+
+Let's inspect the output file `minv_ij.dat` and locate the 1st k point (Gamma point). Bands 3-8 correspond to split off (SO), light hole (LH), and heavy hole (HH):
+```
+...
+# band 1=xx;     2=yy;      3=zz;     4=yz;       5=xz;      6=xy
+# KP: 1 NBCDER: 16 NEMAX: 180
+...
+ 3 -4.339E+00 -4.339E+00 -4.339E+00 -3.356E-04 -3.340E-04 -3.359E-04
+ 4 -4.339E+00 -4.339E+00 -4.339E+00 -3.305E-04 -3.263E-04 -3.295E-04
+ 5 -5.185E+00 -5.185E+00 -5.185E+00 -2.640E+00 -2.640E+00 -2.640E+00
+ 6 -5.185E+00 -5.185E+00 -5.185E+00 -2.640E+00 -2.640E+00 -2.640E+00
+ 7 -3.737E+00 -3.737E+00 -3.737E+00  2.640E+00  2.640E+00  2.640E+00
+ 8 -3.737E+00 -3.737E+00 -3.737E+00  2.640E+00  2.640E+00  2.640E+00
+...
+```
+Each eigenstate is double degenerate (due to SOC and Gamma symmetry). The effective masses in [100] direction are
+```
+m_SO(xx)/m0 = 1/(-4.339) = -0.23
+m_LH(xx)/m0 = 1/(-5.185) = -0.19
+m_HH(xx)/m0 = 1/(-3.737) = -0.27
+```
+
+Bottom of the conduction band (bands 9-10) is located at k point #15. Here is the relevant section of the output file `minv_ij.dat`:
+```
+# KP: 15 NBCDER: 16 NEMAX: 180
+...
+ 9  5.181E+00  1.062E+00  5.181E+00 -1.453E-06 -1.321E-04 -1.445E-06
+10  5.181E+00  1.062E+00  5.181E+00 -1.443E-06 -1.318E-04 -1.437E-06
+...
+```
+We can determine longitudinal and transverse masses in the conduction band:
+```
+m_CB(xx)/m0 = 1/1.062 = 0.94
+m_CB(yy)/m0 = 1/5.181 = 0.19
+```
+
+Results can be compared to [all electron calculations](https://github.com/rubel75/mstar/wiki/Tutorial-Si-with-SOC-(WIEN2k)) with WIEN2k.
