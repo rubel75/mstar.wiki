@@ -75,7 +75,7 @@ Once we have `case.mommat2[up/dn]` file, we can run `mstar` to calculate the eff
 
 ### Extended basis set
 
-It is notoriously difficult to converge m* for bands with a significant contribution of _d_ electrons. The efficient solution is to extend the basis set by including high-energy local orbitals (HELOs). It is done by executing
+It is notoriously difficult to converge m* for bands with a significant contribution of _d_ electrons (see example of CuI in [arXiv:2007.03816 [cond-mat.mtrl-sci]](https://arxiv.org/abs/2007.03816)). The efficient solution is to extend the basis set by including high-energy local orbitals (HELOs). It is done by executing
 ```
 x_nmr -mode in1 -nodes 3 -up
 cp case.in1(c)_nmr case.in1(c)
