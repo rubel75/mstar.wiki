@@ -47,3 +47,5 @@ Gamma
  7 7 7
  0 0 0
 ```
+
+POTCAR: PAW_PBE Si 05Jan2001 potential was used from `potpaw_PBE.54/Si/POTCAR`
