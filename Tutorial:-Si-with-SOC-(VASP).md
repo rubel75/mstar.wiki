@@ -25,7 +25,7 @@ LSORBIT = T
 SAXIS =   0 0 1
 GGA_COMPAT = F
 ```
-Since this is a small calculation, we can do SCF with a large number of bands in one shot. A more efficient (for large cases) is a 2-step approach: (1) get the SCF charge density with a default number of bands, and then (2) add more bands. See steps 1 and 2 on [VASP Wiki](https://www.vasp.at/wiki/index.php/Bandgap_of_Si_in_GW)
+Since this is a small calculation, we can do SCF with a large number of bands in one shot. A more efficient (for large cases) is a 2-step approach: (1) get the SCF charge density with a default number of bands, and then (2) add more bands. See steps 1 and 2 on [VASP Wiki](https://www.vasp.at/wiki/index.php/Bandgap_of_Si_in_GW). Results for m* are quite forgiving to ENCUT, so there is no need to raise it beyond ENMAX in the POTCAR file.
 
 POSCAR
 ```
@@ -49,7 +49,7 @@ Gamma
  7 7 7
  0 0 0
 ```
-Since the conduction band min is not at Gamma, the choice of k point mesh is important. With 7x7x7 you get a k point (#15) very close to the minimum.
+Since the conduction band min is not at Gamma, the choice of k point mesh is important. With 7x7x7 you get a k point (#15) very close to the minimum. Results for m* are quite forgiving to the k-mesh because it is not a finite difference technique. There is no need to make a dense mesh as as one would normally do for optical calculations.
 
 POTCAR: PAW_PBE Si 05Jan2001 potential was used from `potpaw_PBE.54/Si/POTCAR`
 
