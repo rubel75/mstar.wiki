@@ -6,4 +6,4 @@ Welcome to the `mstar` wiki!
 
 * [Tutorial: Si with SOC (WIEN2k)](https://github.com/rubel75/mstar/wiki/Tutorial-Si-with-SOC-(WIEN2k))
 
-* Tutorial: Si with SOC (VASP, coming soon)
+* [Tutorial: Si with SOC (VASP)](https://github.com/rubel75/mstar/wiki/Tutorial:-Si-with-SOC-(VASP))
