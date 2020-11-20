@@ -10,7 +10,7 @@ and disable a finite differences derivative of the cell-periodic part of the orb
 ```
 LPEAD =.FALSE.
 ```
-Tests show that m* values calculated with `LPEAD =.TRUE.` make no sense.
+Tests show that m* values calculated with `LPEAD =.TRUE.` are inaccurate, since this option implies a finite difference on a regular k-point grid. It is too sparse for accurate effective mass calculations even at the very high k-mesh density.
 
 Eventually you need to check the convergence of calculated m* with respect to `NBANDS`. Our experience shows that _s-p_ chemical bonds are easier to converge.
 
