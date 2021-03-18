@@ -2,6 +2,9 @@ We calculate the effective masses in Si with spin-orbit coupling (SOC) with GGA-
 ```
 #!/bin/bash
 
+# SCRATCH setting will ensure that vector files are in the case folder
+export SCRATCH=./
+
 # case name = directory name
 case=${PWD##*/}
 
