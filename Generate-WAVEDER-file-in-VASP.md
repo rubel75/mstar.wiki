@@ -2,11 +2,13 @@ In VASP calculations use
 ```
 LOPTICS = .TRUE.
 ```
-and increase (**at least x3**) the default VASP total number of bands. The aim is to increase the number of terms in the perturbation series (it converges as 1/energy) and reach empty bands with the energy ~7 Ry above the Fermi energy. There is no universal number, but this is a good/conservative starting point for s-p chemical bonds. Eventually you need to check the convergence of calculated m* with respect to NBANDS. States with a significant contribution of d electrons can be tough to converge. In WIEN2k for d electrons we recommend expanding the basis set by adding high-energy local orbitals, but there is no such option in VASP, unfortunately.
+and increase (**at least x3**) the default VASP total number of bands.
 ```
 NBANDS = XXXX
 ```
-and disable a finite differences derivative of the cell-periodic part of the orbitals
+The aim is to increase the number of terms in the perturbation series (it converges as 1/energy) and reach empty bands with the energy ~7 Ry above the Fermi energy. There is no universal number, but this is a good/conservative starting point for s-p chemical bonds. Eventually you need to check the convergence of calculated m* with respect to NBANDS. States with a significant contribution of d electrons can be tough to converge. In WIEN2k for d electrons we recommend expanding the basis set by adding high-energy local orbitals, but there is no such option in VASP, unfortunately.
+
+Also, it is (**important to disable**) a finite differences derivative of the cell-periodic part of the orbitals
 ```
 LPEAD =.FALSE.
 ```
