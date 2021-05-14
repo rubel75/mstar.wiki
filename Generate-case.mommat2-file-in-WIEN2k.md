@@ -6,9 +6,6 @@
   ```
   K-VECTORS FROM UNIT:4   -9.0      10.0    10   emin / de (emax=Ef+de) / nband
   -----------------------------------^
-  ...
-  ON           ON/OFF   writes MME to unit 4
-  -^
   ```
   Here is the relevant part of `case.inso`
   ```
@@ -42,6 +39,9 @@
   ```
   -5.0 7.0 9999 Emin, Emax for matrix elements, NBvalMAX
   ------^
+  ...
+  ON           ON/OFF   writes MME to unit 4
+  -^
   ```
   Emin is set by default to -5 Ry, but sometimes it is not low enough. Check lowest energy eigenvalues in `case.energy[so[up]]` and make sure your Emin is lower than the lowest energy eigenstate.
 
