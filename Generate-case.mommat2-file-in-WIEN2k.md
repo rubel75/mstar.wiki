@@ -55,7 +55,7 @@
   ```
   head model1.mommat2[up]
   ```
-  This is a sample output
+  This is a sample output (WIEN2k prior to v20.1)
   ```
      Complex momentum matrix elements: (Re_x,Im_x),(Re_y,Im_y),(Re_z,Im_z)
 
