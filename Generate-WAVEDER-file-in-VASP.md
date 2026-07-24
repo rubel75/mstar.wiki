@@ -1,5 +1,3 @@
-## Preparing `WAVEDER` with VASP
-
 A two-step workflow is recommended. This approach is not applicable to hybrid-functional calculations.
 
 Use the `_GW` PAW datasets in `POTCAR` for both steps. They are optimized for representing unoccupied states far above the Fermi level and provide a more suitable PAW projector basis for the high-energy empty states entering the intermediate-state sums.
